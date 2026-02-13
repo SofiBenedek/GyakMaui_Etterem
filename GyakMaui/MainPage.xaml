@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="GyakMaui.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#F2F2F2">
+
+    <VerticalStackLayout Padding="16" Spacing="12">
+
+        <Label Text="Dashboard" FontSize="28" FontAttributes="Bold" />
+
+        <Grid ColumnDefinitions="*,*" RowDefinitions="Auto,Auto" ColumnSpacing="12" RowSpacing="12">
+
+            <Frame Grid.Row="0" Grid.Column="0"
+                   BackgroundColor="White"
+                   CornerRadius="16"
+                   Padding="14">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Eladott ételek (db)" Opacity="0.6"/>
+                    <Label Text="{Binding SaledFoodCount}"
+                           FontSize="22"
+                           FontAttributes="Bold"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="0" Grid.Column="1"
+                   BackgroundColor="White"
+                   CornerRadius="16"
+                   Padding="14">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Összes bevétel" Opacity="0.6"/>
+                    <Label Text="{Binding AllIncome, StringFormat='{0} Ft'}"
+                           FontSize="22"
+                           FontAttributes="Bold"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame Grid.Row="1" Grid.ColumnSpan="2"
+                   BackgroundColor="White"
+                   CornerRadius="16"
+                   Padding="14">
+                <VerticalStackLayout Spacing="6">
+                    <Label Text="Kifizetett tételek száma" Opacity="0.6"/>
+                    <Label Text="{Binding PaidCount}"
+                           FontSize="18"
+                           FontAttributes="Bold"/>
+                </VerticalStackLayout>
+            </Frame>
+
+        </Grid>
+
+    </VerticalStackLayout>
+</ContentPage>

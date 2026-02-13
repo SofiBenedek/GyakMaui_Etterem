@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GyakMaui", "GyakMaui\GyakMaui.csproj", "{20A5037A-D0DF-4A5E-B02F-29CA4A62F22F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{20A5037A-D0DF-4A5E-B02F-29CA4A62F22F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20A5037A-D0DF-4A5E-B02F-29CA4A62F22F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20A5037A-D0DF-4A5E-B02F-29CA4A62F22F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20A5037A-D0DF-4A5E-B02F-29CA4A62F22F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D4625ECA-CCD9-4C6B-9A29-473B9657D469}
+	EndGlobalSection
+EndGlobal
